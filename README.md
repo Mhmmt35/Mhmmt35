@@ -14,9 +14,9 @@ I am an Electrical and Electronics Engineering graduate of Izmir University of E
 
 ## Selected engineering projects
 
-- **Autonomous mobile robot (RATT):** Robotics research involving ROS 2, SLAM, navigation and system integration.
+- **Robotic Autonomous Tow Truck (RATT):** Robotics research involving ROS 2, SLAM, navigation and system integration.
 - **Robot arm simulation:** ROS 2-based robot kinematics and simulation.
-- **A* path planning:** Algorithm development and a Python-based visual simulation.
+- **A\* path planning:** Algorithm development and a Python-based visual simulation.
 - **PLC & HMI automation:** Industrial control using Siemens S7-1200 and HMI interfaces.
 - **Wearable antenna:** Academic work on 2.4 GHz antenna design and characterization.
 
